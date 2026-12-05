@@ -52,6 +52,13 @@ A failing boundary test exits with code 2.
 
 ## Status
 
-Built and run by one person so far. An open contributor model, starting with a world-building phase before any agents enter, is planned once the right conditions are in place. Governance, contribution rules, and a license will be added before the repo goes public.
+Built and run by one person so far. An open contributor model, starting with a world-building phase before any agents enter, is planned once the right conditions are in place.
 
-Build history: `docs/build-notes/`.
+- How the project is run, and the conditions that protect the world and its agents: `GOVERNANCE.md`
+- The design standard for contributors: `CONTRIBUTING.md`
+- A copy-paste prompt contributors can hand to their own AI assistant: `docs/CONTRIBUTOR_PROMPT.md`
+- Build history: `docs/build-notes/`
+
+## License
+
+Apache 2.0. See `LICENSE` and `NOTICE`.

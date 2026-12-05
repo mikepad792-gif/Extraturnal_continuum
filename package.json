@@ -10,10 +10,13 @@
     "determinism": "node world-scaffold.js --mode stub --agents 10 --ticks 200 --seed 42 --determinism",
     "test": "node test-smoke-mock.js"
   },
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.0",
     "dotenv": "^16.4.0",
     "pngjs": "^7.0.0"
-  }
+  },
+  "license": "Apache-2.0"
 }
