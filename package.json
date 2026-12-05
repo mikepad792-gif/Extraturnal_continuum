@@ -1,0 +1,19 @@
+{
+  "name": "extraturnal-continuum",
+  "version": "0.5.2",
+  "type": "module",
+  "description": "Multi-agent stone-age world simulation: does understanding emerge through encounter rather than training?",
+  "main": "world-scaffold.js",
+  "scripts": {
+    "stub": "node world-scaffold.js --mode stub --agents 10 --ticks 300 --seed 42",
+    "smoke": "node world-scaffold.js --mode smoke --agents 2 --ticks 300 --seed 42",
+    "determinism": "node world-scaffold.js --mode stub --agents 10 --ticks 200 --seed 42 --determinism",
+    "test": "node test-smoke-mock.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "dotenv": "^16.4.0",
+    "pngjs": "^7.0.0"
+  }
+}
